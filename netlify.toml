@@ -1,0 +1,9 @@
+# Static site — no build step. Netlify serves the repo root as-is.
+[build]
+  publish = "."
+
+# Long-cache fingerprintable assets (images, fonts, etc.)
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

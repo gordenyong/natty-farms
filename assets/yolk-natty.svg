@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F7EFD9"/>
+  <circle cx="150" cy="150" r="118" fill="#FBF3DC"/>
+  <circle cx="150" cy="150" r="118" fill="none" stroke="#EAD9A8" stroke-width="2"/>
+  <circle cx="150" cy="150" r="56" fill="#E58A1F"/>
+  <circle cx="150" cy="150" r="56" fill="none" stroke="#CE7212" stroke-width="3"/>
+  <ellipse cx="131" cy="131" rx="14" ry="9" fill="#F6B95A"/>
+</svg>

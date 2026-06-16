@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Editor / tooling
+.claude/
+*.log
+
+# Dependencies (none today, but just in case)
+node_modules/
